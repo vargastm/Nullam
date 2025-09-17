@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nullam quis semper leo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <button class="hamburger-menu" id="hamburgerMenu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    
+    <nav class="desktop-nav">
+      <ul>
+        <li><a href="#">Pra você</a></li>
+        <li><a href="#">Institucional</a></li>
+        <li><a href="#">Contatos</a></li>
+        <li><a href="#">Sistemas</a></li>
+      </ul>
+    </nav>
+    
+    <nav class="mobile-nav" id="mobileNav">
+      <ul>
+        <li><a href="#">Pra você</a></li>
+        <li><a href="#">Institucional</a></li>
+        <li><a href="#">Contatos</a></li>
+        <li><a href="#">Sistemas</a></li>
+      </ul>
+    </nav>
+    
+    <div class="social-links">
+      <a href=""><i class="bi bi-search"></i></a>
+      <a href=""><i class="bi bi-bell"></i></a>
+      <a href=""><i class="bi bi-person-circle"></i></a>
+    </div>
+  </header>
+  <div class="container-fluid">
+    <div class="row">
+      <div class="col-lg-9">
+        <main>
+          <div class="carousel-wrapper">
+            <button class="carousel-control-prev external-control" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+              <i class="bi bi-chevron-left"></i>
+              <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next external-control" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+              <i class="bi bi-chevron-right"></i>
+              <span class="visually-hidden">Próximo</span>
+            </button>
+            
+            <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="carousel-content">
+                    <div class="carousel-image">
+                      <img src="images/image1.jpg" 
+                           alt="Equipe trabalhando em mesa de reunião" class="d-block w-100">
+                    </div>
+                    <div class="carousel-text">
+                      <span class="badge">Serviços</span>
+                      <h1>Nullam quis semper leo</h1>
+                      <p>Nullam quis semper leo, in dignissim magna. Nunc at nulla blandit, porta massa vitae, viverra augue. Praesent vulputate cursus velit. Donec nibh odio, volutpat et posuere at, pellentesque viverra lorem. Vestibulum lobortis vulputate dolor eget cursus. Nulla sagittis enim a rutrum accumsan. Vestibulum in mattis dolor.</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="carousel-item">
+                  <div class="carousel-content">
+                    <div class="carousel-image">
+                      <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                           alt="Pessoas trabalhando com laptops" class="d-block w-100">
+                    </div>
+                    <div class="carousel-text">
+                      <span class="badge">Tecnologia</span>
+                      <h1>Nullam quis semper leo</h1>
+                      <p>Nullam quis semper leo, in dignissim magna. Nunc at nulla blandit, porta massa vitae, viverra augue. Praesent vulputate cursus velit. Donec nibh odio, volutpat et posuere at, pellentesque viverra lorem. Vestibulum lobortis vulputate dolor eget cursus. Nulla sagittis enim a rutrum accumsan. Vestibulum in mattis dolor.</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="carousel-item">
+                  <div class="carousel-content">
+                    <div class="carousel-image">
+                      <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                           alt="Reunião de negócios" class="d-block w-100">
+                    </div>
+                    <div class="carousel-text">
+                      <span class="badge">Consultoria</span>
+                      <h1>Nullam quis semper leo</h1>
+                      <p>Nullam quis semper leo, in dignissim magna. Nunc at nulla blandit, porta massa vitae, viverra augue. Praesent vulputate cursus velit. Donec nibh odio, volutpat et posuere at, pellentesque viverra lorem. Vestibulum lobortis vulputate dolor eget cursus. Nulla sagittis enim a rutrum accumsan. Vestibulum in mattis dolor.</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="carousel-item">
+                  <div class="carousel-content">
+                    <div class="carousel-image">
+                      <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                           alt="Escritório moderno" class="d-block w-100">
+                    </div>
+                    <div class="carousel-text">
+                      <span class="badge">Inovação</span>
+                      <h1>Nullam quis semper leo</h1>
+                      <p>Nullam quis semper leo, in dignissim magna. Nunc at nulla blandit, porta massa vitae, viverra augue. Praesent vulputate cursus velit. Donec nibh odio, volutpat et posuere at, pellentesque viverra lorem. Vestibulum lobortis vulputate dolor eget cursus. Nulla sagittis enim a rutrum accumsan. Vestibulum in mattis dolor.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+              </div>
+            </div>
+          </div>
+
+          <section class="news-section">
+           <div class="news-section-header">
+            <h2>Últimas notícias</h2>
+            <a href="#">
+              <i class="bi bi-bookmark-fill"></i>
+              Notícias salvas</a>
+           </div>
+           <div class="news-list">
+            <div class="news-item">
+              <img src="images/image2.png" alt="Notícia 1">
+              <div>
+                <span class="purple">Radar</span>
+                <h3>Nullam quis semper leo Nullam quis semper leoNullam quis semper leo</h3>
+                <p>Nullam quis semper leo, in dignissim magna. Nunc at nulla blandit, porta massa vitae, viverra augue. Praesent vulputate cursus velit. Donec nibh odio, volutpat et posuere at, pellentesque viverra lorem. Vestibulum lobortis vulputate dolor eget cursus. </p>
+                <div>
+                  <p>19 Ago 2025</p>
+                  <a href="#">
+                    <i class="bi bi-bookmark"></i>
+                    Salvar</a>
+                </div>
+              </div>
+            </div>
+            <div class="news-item">
+              <img src="images/image3.png" alt="Notícia 2">
+              <div>
+                <span class="olive">Pessoas</span>
+                <h3>Nullam quis semper leo Nullam quis semper leoNullam quis semper leo</h3>
+                <p>Nullam quis semper leo, in dignissim magna. Nunc at nulla blandit, porta massa vitae, viverra augue. Praesent vulputate cursus velit. Donec nibh odio, volutpat et posuere at, pellentesque viverra lorem. Vestibulum lobortis vulputate dolor eget cursus. </p>
+                <div>
+                  <p>18 Ago 2025</p>
+                  <a href="#">
+                    <i class="bi bi-bookmark"></i>
+                    Salvar</a>
+                </div>
+              </div>
+            </div>
+            <div class="old-news">
+              <div class="news-item">
+                <img src="images/image4.png" alt="Notícia 3">
+                <div>
+                  <span class="blue">Institucional</span>
+                  <h3>Começamos mais uma etapa dos tre...</h3>
+                  <p>Nullam quis semper leo, in dignissim magna. Nunc at null... </p>
+                  <div>
+                    <p>18 Ago 2025</p>
+                    <a href="#">
+                      <i class="bi bi-bookmark"></i>
+                      Salvar</a>
+                  </div>
+                </div>
+              </div>
+              <div class="news-item">
+                <img src="images/image5.png" alt="Notícia 4">
+                <div>
+                  <span class="blue">Verticalizando</span>
+                  <h3>Seu VA e VR<br> são flex!</h3>
+                  <p>Nullam quis semper leo, in dignissim magna. Nunc at null... </p>
+                  <div>
+                    <p>18 Ago 2025</p>
+                    <a href="#">
+                      <i class="bi bi-bookmark"></i>
+                      Salvar</a>
+                  </div>
+                </div>
+              </div>
+              <div class="news-item">
+                <img src="images/image6.png" alt="Notícia 5">
+                <div>
+                  <span class="olive">Pessoas</span>
+                  <h3>Como eu era X<br> Como eu estou!</h3>
+                  <p>Nullam quis semper leo, in dignissim magna. Nunc at null... </p>
+                  <div>
+                    <p>18 Ago 2025</p>
+                    <a href="#">
+                      <i class="bi bi-bookmark"></i>
+                      Salvar</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+           </div>
+           <div class="see-more">
+            <a href="#" >Ver mais notícias
+              <i class="bi bi-chevron-down"></i>
+             </a>
+           </div>
+          </section>
+          
+          <section class="quick-access-section">
+            <h2 class="section-title">Acesso rápido</h2>
+            <div class="quick-access-grid">
+              <div class="quick-access-item">
+                <div class="quick-access-icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <span class="quick-access-label">Atendimento</span>
+              </div>
+              
+              <div class="quick-access-item">
+                <div class="quick-access-icon">
+                  <i class="bi bi-clock-history"></i>
+                </div>
+                <span class="quick-access-label">Ajustar o ponto</span>
+              </div>
+              
+              <div class="quick-access-item">
+                <div class="quick-access-icon">
+                  <i class="bi bi-book"></i>
+                </div>
+                <span class="quick-access-label">Aprendizagem</span>
+              </div>
+              
+              <div class="quick-access-item">
+                <div class="quick-access-icon">
+                  <img src="icons/file-plus.svg" alt="Abrir chamado">
+                </div>
+                <span class="quick-access-label">Abrir chamado</span>
+              </div>
+              
+              <div class="quick-access-item">
+                <div class="quick-access-icon">
+                  <i class="bi bi-person"></i>
+                </div>
+                <span class="quick-access-label">Meu perfil</span>
+              </div>
+              
+              <div class="quick-access-item">
+                <div class="quick-access-icon">
+                  <img src="icons/layers.svg" alt="Modelos de trabalho">
+                </div>
+                <span class="quick-access-label">Modelos de trabalho</span>
+              </div>
+              
+              <div class="quick-access-item">
+                <div class="quick-access-icon">
+                  <i class="bi bi-graph-up"></i>
+                </div>
+                <span class="quick-access-label">Gestão de desempenho</span>
+              </div>
+              
+              <div class="quick-access-item">
+                <div class="quick-access-icon">
+                  <img src="icons/file-share.svg" alt="Declarar vínculo">
+                </div>
+                <span class="quick-access-label">Declarar vínculo</span>
+              </div>
+              
+              <div class="quick-access-item">
+                <div class="quick-access-icon">
+                  <i class="bi bi-clipboard-check"></i>
+                </div>
+                <span class="quick-access-label">Relatórios e declarações</span>
+              </div>
+              
+              <div class="quick-access-item">
+                <div class="quick-access-icon">
+                  <img src="icons/card.svg" alt="Requisição de crachá">
+                </div>
+                <span class="quick-access-label">Requisição de crachá</span>
+              </div>
+              
+              <div class="quick-access-item">
+                <div class="quick-access-icon">
+                  <img src="icons/alert.svg" alt="Comunicar acidente de trabalho">
+                </div>
+                <span class="quick-access-label">Comunicar acidente de trabalho</span>
+              </div>
+              
+              <div class="quick-access-item">
+                <div class="quick-access-icon">
+                  <i class="bi bi-arrow-right"></i>
+                </div>
+                <span class="quick-access-label">Ver mais</span>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+      
+      <div class="col-lg-3 p-0">
+        <aside>
+          <section class="sidebar-section">
+            <div class="section-header">
+              <i class="bi bi-clock-history"></i>
+              <h2>Registro de ponto</h2>
+            </div>
+            <a href="" class="btn btn-primary w-100 mb-3">Entrada</a>
+            <div class="sidebar-links">
+              <a href="#" class="sidebar-link">
+                <span>Outras opções de registro</span>
+                <i class="bi bi-chevron-right"></i>
+              </a>
+              <a href="#" class="sidebar-link">
+                <span>Últimos registros</span>
+                <i class="bi bi-chevron-right"></i>
+              </a>
+              <a href="#" class="sidebar-link">
+                <span>Controle de ponto</span>
+                <i class="bi bi-chevron-right"></i>
+              </a>
+              <a href="#" class="sidebar-link">
+                <span>Pendências no seu ponto</span>
+                <i class="bi bi-chevron-right"></i>
+              </a>
+            </div>
+          </section>
+          
+          <section class="sidebar-section">
+            <div class="section-header">
+              <i class="bi bi-clock"></i>
+              <h2>Controle de ponto</h2>
+              <i class="bi bi-chevron-right  ms-auto"></i>
+            </div>
+          </section>
+          
+          <section class="sidebar-section vacancies">
+            <div class="section-header">
+              <i class="bi bi-box-arrow-in-up-right"></i>
+              <h2>Vagas para recrutamento interno</h2>
+            </div>
+            <div class="job-list">
+              <div class="job-item">
+                <div>
+                  <h4>Holding comercial e marketing</h4>
+                  <p>Assistente Administrativo I <br>pessoas com deficiência</p>
+                </div>
+                <i class="bi bi-chevron-right"></i>
+              </div>
+              <div class="job-item">
+                <div>
+                  <h4>Seguros</h4>
+                  <p>Analista Engenharia de software sênior | SRE</p>
+                </div>
+                <i class="bi bi-chevron-right"></i>
+              </div>
+              <div class="job-item">
+                <div>
+                  <h4>Serviços</h4>
+                  <p>Analista de Implantação  SR.</p>
+                </div>
+                <i class="bi bi-chevron-right"></i>
+              </div>
+            </div>
+            <a href="#" class="jobs-link">
+              <span>Ver todas as vagas</span>
+            </a>
+          </section>
+
+          <section class="sidebar-section events">
+            <div class="section-header">
+              <i class="bi bi-calendar4-event"></i>
+              <h2>Eventos</h2>
+            </div>
+            <div class="hr"></div>
+            <div class="event-list">
+              <div class="event-item">
+                <div class="event-date">
+                  <p class="event-day">28</p>
+                  <p class="event-month">nov</p>
+                </div>
+                <div class="event-info">
+                  <p class="event-time">sex, 16:00</p>
+                  <p class="event-description">Café da manhã com líderes</p>
+                </div>
+                <i class="bi bi-chevron-right"></i>
+              </div>
+              <div class="event-item">
+                <div class="event-date">
+                  <p class="event-day">19</p>
+                  <p class="event-month">nov</p>
+                </div>
+                <div class="event-info">
+                  <p class="event-time">sex, 19:00</p>
+                  <p class="event-description">Festa de fim de ano</p>
+                </div>
+                <i class="bi bi-chevron-right"></i>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </div>
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div class="footer-column">
+        <h3 class="footer-title">Pra você</h3>
+        
+        <div class="footer-subsection">
+          <h4 class="footer-subtitle">Atração e seleção</h4>
+          <ul class="footer-links">
+            <li><a href="#">Recrutamento Interno</a></li>
+            <li><a href="#">Indique um colega</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-subsection">
+          <h4 class="footer-subtitle">Carreira e desenvolvimento</h4>
+          <ul class="footer-links">
+            <li><a href="#">LOAD - Hub de aprendizagem</a></li>
+            <li><a href="#">Biblioteca</a></li>
+            <li><a href="#">Cursos externos</a></li>
+            <li><a href="#">Treinamentos obrigatórios</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-subsection">
+          <h4 class="footer-subtitle">Performance</h4>
+          <ul class="footer-links">
+            <li><a href="#">Ciclo de performance - Gestão de desempenho</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-subsection">
+          <h4 class="footer-subtitle">Remuneração</h4>
+          <ul class="footer-links">
+            <li><a href="#">Demonstrativo</a></li>
+            <li><a href="#">Remuneração variável</a></li>
+            <li><a href="#">Programa PLR</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-column">
+        <div class="footer-subsection mt-48">
+          <h4 class="footer-subtitle">Benefícios</h4>
+          <ul class="footer-links">
+            <li><a href="#">Alimentação e refeição</a></li>
+            <li><a href="#">Assistência social</a></li>
+            <li><a href="#">Bem estar e parcerias</a></li>
+            <li><a href="#">Bolsa de estudos</a></li>
+            <li><a href="#">Creches e Babá</a></li>
+            <li><a href="#">Farmácia</a></li>
+            <li><a href="#">Férias</a></li>
+            <li><a href="#">Saúde e Odonto</a></li>
+            <li><a href="#">Previdência</a></li>
+            <li><a href="#">Transporte e mobilidade</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-column">
+        <h3 class="footer-title">Institucional</h3>
+        
+        <div class="footer-subsection">
+          <h4 class="footer-subtitle">Cultura, estratégia e comunicação</h4>
+          <ul class="footer-links">
+            <li><a href="#">Comunicação interna e engajamento</a></li>
+            <li><a href="#">Cultura</a></li>
+            <li><a href="#">Guia de marca e apresentações institucionais</a></li>
+            <li><a href="#">Personas</a></li>
+            <li><a href="#">Temporada 25-30</a></li>
+            <li><a href="#">Temporadas anteriores</a></li>
+            <li><a href="#">Podcasts</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-subsection">
+          <h4 class="footer-subtitle">Programas Institucionais</h4>
+          <ul class="footer-links">
+            <li><a href="#">Juntos Diversidade e Inclusão</a></li>
+            <li><a href="#">Jovem aprendiz</a></li>
+            <li><a href="#">Pesquisas Institucionais</a></li>
+            <li><a href="#">Saúde Integral</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-column">
+        <div class="footer-subsection mt-48">
+          <h4 class="footer-subtitle">Tecnologia e Inovação</h4>
+          <ul class="footer-links">
+            <li><a href="#">Status Page - Sistemas e Ambiente</a></li>
+            <li><a href="#">Capacitação Tech</a></li>
+            <li><a href="#">Programa de Formação da TI</a></li>
+            <li><a href="#">Espaço de Arquitetura</a></li>
+            <li><a href="#">Contatos - Segurança da Informação</a></li>
+            <li><a href="#">Programas de Inovação - Oxigênio</a></li>
+            <li><a href="#">Programa Melhoria Continua Transformação Ágil e Digital</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-subsection">
+          <h4 class="footer-subtitle">Diretrizes Institucionais</h4>
+          <ul class="footer-links">
+            <li><a href="#">Documentos Corporativos</a></li>
+            <li><a href="#">Condições e Manuais</a></li>
+            <li><a href="#">Formulários</a></li>
+            <li><a href="#">Políticas e Normas Internas</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-subsection">
+          <h4 class="footer-subtitle">Sustentabilidade</h4>
+          <ul class="footer-links">
+            <li><a href="#">Sustentabilidade</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-column">
+        <div class="footer-subsection mt-48">
+          <h4 class="footer-subtitle">Serviços corporativos</h4>
+          <ul class="footer-links">
+            <li><a href="#">Agendamento visitantes</a></li>
+            <li><a href="#">Base do Conhecimento</a></li>
+            <li><a href="#">Central de Serviços TI - Help Desk</a></li>
+            <li><a href="#">Cadastro de BP no SAP</a></li>
+            <li><a href="#">Contratação de terceiros</a></li>
+            <li><a href="#">Canais de atendimentos tributos</a></li>
+            <li><a href="#">Compras</a></li>
+            <li><a href="#">Gestão de fornecedores</a></li>
+            <li><a href="#">Gestão de Prestadores de Serviços</a></li>
+            <li><a href="#">Logística e Documentos</a></li>
+            <li><a href="#">Manutenção e Serviços Prediais</a></li>
+            <li><a href="#">Jurídico Societário</a></li>
+            <li><a href="#">Segurança Corporativo</a></li>
+            <li><a href="#">Regularização e Imobiliário</a></li>
+            <li><a href="#">Projetos Prediais</a></li>
+            <li><a href="#">Reservas de Salas</a></li>
+            <li><a href="#">Prevenção a Fraudes</a></li>
+            <li><a href="#">Sinistro Auto - Apoio Sucursais</a></li>
+            <li><a href="#">Selos de Estacionamento</a></li>
+            <li><a href="#">Viagens Corporativos</a></li>
+            <li><a href="#">Vistória Prévias</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-column">
+        <h3 class="footer-title">Contatos</h3>
+        
+        <div class="footer-subsection">
+          <h4 class="footer-subtitle">Lista de contatos</h4>
+          <ul class="footer-links">
+            <li><a href="#">Lista de Contatos</a></li>
+            <li><a href="#">Organograma</a></li>
+            <li><a href="#">Sucursais</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-subsection">
+          <h4 class="footer-subtitle">Fale com</h4>
+          <ul class="footer-links">
+            <li><a href="#">Fale com</a></li>
+          </ul>
+        </div>
+
+        <h3 class="footer-title">Sistema</h3>
+        
+        <div class="footer-subsection">
+          <h4 class="footer-subtitle">Todos os sistemas</h4>
+          <ul class="footer-links">
+            <li><a href="#">Organograma</a></li>
+            <li><a href="#">Sucursais</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-links-extras">
+      <div>
+        <i class="bi bi-link"></i>
+        <p>Links externos</p>
+      </div>
+      <div>
+        <i class="bi bi-folder"></i>
+        <p>Meus documentos</p>
+      </div>
+      <div>
+        <i class="bi bi-exclamation-circle"></i>
+        <p>Canal de denúncias</p>
+      </div>
+    </div>
+  </footer>
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
